@@ -1,0 +1,38 @@
+[
+  {
+    "SKU": "KKDB",
+    "file": "money-tree.jpg",
+    "bytes": 28185,
+    "sha256": "175dbde7a030f1abe336e01ab68fe293e5ceaf3bccfe71d82be4bcf919bd6986"
+  },
+  {
+    "SKU": "TLDB",
+    "file": "pothos.jpg",
+    "bytes": 39144,
+    "sha256": "080a180aafe2df080e25fecb25fcb3dea76877f0114fc748421d72ef923e529c"
+  },
+  {
+    "SKU": "SDDB",
+    "file": "succulent.jpg",
+    "bytes": 30887,
+    "sha256": "0098bee6c18f7028ac0ab11c3835a53fb95d7f840b38e75bd31dcc806e57f990"
+  },
+  {
+    "SKU": "LHDS",
+    "file": "snake-plant.jpg",
+    "bytes": 17614,
+    "sha256": "772c74b3ac4eaa4dba8b08fbdceb565c02f91e42d750dd0fb6556e6efe7d2994"
+  },
+  {
+    "SKU": "CCS12",
+    "file": "ceramic-pot.jpg",
+    "bytes": 14822,
+    "sha256": "0673679af4df9b6d66b88e1e1076fcae3cfccec1470a95572b6930aeda0956fe"
+  },
+  {
+    "SKU": "HERO",
+    "file": "green-corner.jpg",
+    "bytes": 31794,
+    "sha256": "ddc36f811f6897430858f19d79766c58d01c8974396ab6851a49411f536320c5"
+  }
+]

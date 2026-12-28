@@ -1,0 +1,50 @@
+[
+  {
+    "SKU": "KKDB",
+    "File": "money-tree.jpg",
+    "Url": "https://www.ikea.com/pimg/0554571_pe659811_s5.jpg",
+    "Source": "https://www.ikea.com/jp/ja/p/pachira-aquatica-potted-plant-guinea-chestnut-50371220/",
+    "Description": "Kim ngân có tán lá xanh và dáng thân đặc trưng, phù hợp làm điểm nhấn cho bàn làm việc hoặc kệ nhỏ.",
+    "Care": "Quan sát độ ẩm đất trước khi tưới, tránh nước đọng trong chậu. Đặt nơi có ánh sáng phù hợp và điều chỉnh theo tình trạng thực tế của cây."
+  },
+  {
+    "SKU": "TLDB",
+    "File": "pothos.jpg",
+    "Url": "https://succulentsbox.com/cdn/shop/products/GoldenPothos-8_-_36.95_2_1200x.jpg?v=1768463760",
+    "Source": "https://succulentsbox.com/products/pothos-golden",
+    "Description": "Trầu bà với những chiếc lá hình tim, tạo khoảng xanh tự nhiên cho bàn, kệ sách hoặc góc làm việc.",
+    "Care": "Theo dõi độ ẩm và khả năng thoát nước. Lau lá nhẹ nhàng, tránh vị trí quá nóng và nắng gắt kéo dài."
+  },
+  {
+    "SKU": "SDDB",
+    "File": "succulent.jpg",
+    "Url": "https://succulentsbox.com/cdn/shop/products/echeveriaelegans4inch_1_1200x.jpg?v=1751862649",
+    "Source": "https://succulentsbox.com/products/echeveria-elegans-gray-silver",
+    "Description": "Sen đá nhỏ gọn với những lớp lá xếp thành hoa thị, dành cho một góc bàn xinh hoặc quà tặng gần gũi.",
+    "Care": "Chọn nơi đủ sáng và chậu thoát nước. Kiểm tra đất trước khi tưới, không để chậu bị úng."
+  },
+  {
+    "SKU": "LHDS",
+    "File": "snake-plant.jpg",
+    "Url": "https://cdn.shopify.com/s/files/1/0272/8427/products/1-WHT-CYL-LAURENTII-6_1_copy.jpg?v=1646084386",
+    "Source": "https://shopsucculents.com/products/sansevieria-laurentii-snake-indoor-house-plant-in-6-white-ceramic-cylinder-pot",
+    "Description": "Lưỡi hổ có tán lá thẳng đứng, tạo điểm nhấn ở góc phòng hoặc cạnh bàn làm việc.",
+    "Care": "Giữ chậu thoát nước, kiểm tra độ ẩm trước mỗi lần tưới. Chọn vị trí phù hợp với ánh sáng và diện tích thực tế."
+  },
+  {
+    "SKU": "CCS12",
+    "File": "ceramic-pot.jpg",
+    "Url": "https://media.hornbach.de/hb/packshot/as.70282853.jpg?dvid=8",
+    "Source": "https://www.hornbach.de/p/blumentopf-jarah-keramik-o-12-cm-h-10-cm-weiss/12000938/",
+    "Description": "Chậu sứ trắng kiểu dáng tối giản, kích thước tham khảo 12 cm. Sản phẩm là chậu rỗng, không kèm cây.",
+    "Care": "Lau bằng khăn mềm. Kiểm tra kích thước và lỗ thoát nước trước khi trồng trực tiếp."
+  },
+  {
+    "SKU": "HERO",
+    "File": "green-corner.jpg",
+    "Url": "https://www.solebich.de/sites/www.solebich.de/files/styles/900x490-conditional/public/articleimages/2019/09/1pflegeleichtezimmerpflanzen.jpg?itok=mSoXO-OW",
+    "Source": "https://www.solebich.de/wohnmagazin/kein-gr%C3%BCner-daumen-pflegeleichte-zimmerpflanzen/4832527",
+    "Description": "Góc xanh cho không gian làm việc.",
+    "Care": ""
+  }
+]
